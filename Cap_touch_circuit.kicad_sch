@@ -919,6 +919,12 @@
 		(uuid "0a756ed9-1abf-44ab-ad4b-0cbc7da5ec2a")
 	)
 	(junction
+		(at 121.92 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "213487af-521a-4181-9fde-2279cd24b717")
+	)
+	(junction
 		(at 82.55 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -955,6 +961,12 @@
 		(uuid "4f7e93a3-c480-4839-adc1-e2a8a69ff639")
 	)
 	(junction
+		(at 162.56 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "511b538c-47f4-4fea-9f99-7f626053b1b0")
+	)
+	(junction
 		(at 82.55 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -965,6 +977,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53d98543-5f00-4909-8033-f826e9d6453d")
+	)
+	(junction
+		(at 41.91 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72ab2e78-d88b-4f1a-9ea3-505ba4287da9")
 	)
 	(junction
 		(at 41.91 48.26)
@@ -1039,6 +1057,12 @@
 		(uuid "ee60e1e6-4849-47ac-8600-6360a4fa6ffc")
 	)
 	(junction
+		(at 82.55 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4aa644a-3057-4d61-a6e6-251c8a539eb6")
+	)
+	(junction
 		(at 162.56 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1092,6 +1116,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 109.22) (xy 121.92 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a6efb17-5edf-465d-b85c-513b1c97422f")
+	)
+	(wire
+		(pts
 			(xy 118.11 36.83) (xy 121.92 36.83)
 		)
 		(stroke
@@ -1142,7 +1176,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 106.68) (xy 82.55 106.68)
+			(xy 83.82 111.76) (xy 82.55 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1192,13 +1226,23 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 106.68) (xy 162.56 99.06)
+			(xy 162.56 111.76) (xy 162.56 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "28e589b9-0721-41e7-b52c-70716408b122")
+	)
+	(wire
+		(pts
+			(xy 41.91 109.22) (xy 41.91 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2aa4a053-bb0a-4dde-8303-eb68fa6993b5")
 	)
 	(wire
 		(pts
@@ -1242,7 +1286,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 106.68) (xy 82.55 99.06)
+			(xy 82.55 111.76) (xy 82.55 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1302,6 +1346,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 109.22) (xy 121.92 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44ef930f-2c51-438e-a532-a5d03b105669")
+	)
+	(wire
+		(pts
 			(xy 82.55 78.74) (xy 82.55 88.9)
 		)
 		(stroke
@@ -1349,6 +1403,16 @@
 			(type default)
 		)
 		(uuid "4c97393e-9527-4754-b2b9-1ab4417606e2")
+	)
+	(wire
+		(pts
+			(xy 158.75 109.22) (xy 162.56 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50603d1d-f7a8-438c-83c8-9a1bf217fd0b")
 	)
 	(wire
 		(pts
@@ -1462,6 +1526,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 109.22) (xy 82.55 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "882884b0-2c6a-4f0c-8322-96c283ef4370")
+	)
+	(wire
+		(pts
 			(xy 115.57 165.1) (xy 142.24 165.1)
 		)
 		(stroke
@@ -1542,7 +1616,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 106.68) (xy 41.91 106.68)
+			(xy 43.18 111.76) (xy 41.91 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1602,7 +1676,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 106.68) (xy 162.56 106.68)
+			(xy 163.83 111.76) (xy 162.56 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1632,7 +1706,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 106.68) (xy 121.92 99.06)
+			(xy 121.92 111.76) (xy 121.92 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1649,6 +1723,16 @@
 			(type default)
 		)
 		(uuid "c1a441c9-1a0f-47c5-b335-0815521c059c")
+	)
+	(wire
+		(pts
+			(xy 38.1 109.22) (xy 41.91 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca805f1a-afa6-4d8d-bf6c-aac60487c9f4")
 	)
 	(wire
 		(pts
@@ -1692,6 +1776,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 109.22) (xy 162.56 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f72df0-eeb5-49f2-995d-101892536f42")
+	)
+	(wire
+		(pts
 			(xy 121.92 78.74) (xy 121.92 88.9)
 		)
 		(stroke
@@ -1702,13 +1796,23 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 106.68) (xy 41.91 99.06)
+			(xy 41.91 111.76) (xy 41.91 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ddcba0e1-76af-4568-a856-8f063170cb0e")
+	)
+	(wire
+		(pts
+			(xy 78.74 109.22) (xy 82.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb679b2-594d-471a-bb68-3a153a18a560")
 	)
 	(wire
 		(pts
@@ -1732,7 +1836,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 106.68) (xy 121.92 106.68)
+			(xy 123.19 111.76) (xy 121.92 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1934,6 +2038,30 @@
 			)
 		)
 	)
+	(global_label "DP_ctrl"
+		(shape input)
+		(at 110.49 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e7e0361-9062-41ad-a21c-a93345f6c1eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.7315 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Segment1_ctrl"
 		(shape input)
 		(at 71.12 36.83 180)
@@ -2080,7 +2208,7 @@
 	)
 	(global_label "Digit4_com"
 		(shape input)
-		(at 163.83 106.68 0)
+		(at 163.83 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2090,7 +2218,7 @@
 		)
 		(uuid "4ceb172b-e0a0-4182-881e-92fed32eaf4a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.2775 106.68 0)
+			(at 177.2775 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2174,6 +2302,30 @@
 			)
 		)
 	)
+	(global_label "DP_ctrl"
+		(shape input)
+		(at 71.12 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cc6e15f-e022-4246-a048-aaeb170c46b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 61.3615 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Segment2_ctrl"
 		(shape input)
 		(at 151.13 48.26 180)
@@ -2224,7 +2376,7 @@
 	)
 	(global_label "Digit2_com"
 		(shape input)
-		(at 83.82 106.68 0)
+		(at 83.82 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2234,7 +2386,7 @@
 		)
 		(uuid "758f876d-f100-4844-b257-e36bd753f590")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.2675 106.68 0)
+			(at 97.2675 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2259,6 +2411,30 @@
 		(uuid "7b071d38-7093-4496-abef-917f093a390f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 13.9483 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DP_ctrl"
+		(shape input)
+		(at 30.48 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b3fc2de-1a2b-4392-9fb9-81c30cab4296")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 20.7215 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2510,6 +2686,30 @@
 			)
 		)
 	)
+	(global_label "DP_ctrl"
+		(shape input)
+		(at 151.13 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8462b84-8c76-4d1e-9e33-4248131c9204")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.3715 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Segment3_ctrl"
 		(shape input)
 		(at 71.12 58.42 180)
@@ -2536,7 +2736,7 @@
 	)
 	(global_label "Digit1_com"
 		(shape input)
-		(at 43.18 106.68 0)
+		(at 43.18 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2546,7 +2746,7 @@
 		)
 		(uuid "d497b665-7cff-4508-bdc6-d40df22195fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 56.6275 106.68 0)
+			(at 56.6275 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2584,7 +2784,7 @@
 	)
 	(global_label "Digit3_com"
 		(shape input)
-		(at 123.19 106.68 0)
+		(at 123.19 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2594,7 +2794,7 @@
 		)
 		(uuid "fe0bd8da-b119-4368-a750-c6a54681d687")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.6375 106.68 0)
+			(at 136.6375 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3050,6 +3250,97 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
+		(at 154.94 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1882102e-b242-4953-baa6-451f8473c58a")
+		(property "Reference" "D42"
+			(at 156.5275 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 156.5275 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 154.94 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f349a60a-4ea1-4e42-95dc-4035be4074e8")
+		)
+		(pin "2"
+			(uuid "ea6c47e6-ffd5-42c1-8acb-7657b753c813")
+		)
+		(instances
+			(project "Main_circuit"
+				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
+					(reference "D42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
 		(at 74.93 48.26 180)
 		(unit 1)
 		(body_style 1)
@@ -3225,6 +3516,97 @@
 			(project "Main_circuit"
 				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
 					(reference "D38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 74.93 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e28cc00-a001-4f95-9bb1-d6b22ba72c67")
+		(property "Reference" "D40"
+			(at 76.5175 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 76.5175 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 74.93 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d118fa1-62cd-4fb8-a979-131209d6da38")
+		)
+		(pin "2"
+			(uuid "32d5d087-aca3-4a68-97ae-0ff188d7f45a")
+		)
+		(instances
+			(project "Main_circuit"
+				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -5165,6 +5547,188 @@
 			(project "Main_circuit"
 				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
 					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 114.3 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc7e3b3f-0112-4a80-86a2-26f779892617")
+		(property "Reference" "D41"
+			(at 115.8875 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 115.8875 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 114.3 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 114.3 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9c36d84-d906-4c4a-a464-3373c78294d4")
+		)
+		(pin "2"
+			(uuid "b0519349-85a8-447c-820a-d276fce7a68e")
+		)
+		(instances
+			(project "Main_circuit"
+				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
+					(reference "D41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 34.29 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dd42f29e-e59e-40da-bff6-cee3b2153bca")
+		(property "Reference" "D39"
+			(at 35.8775 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 35.8775 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 34.29 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7a1b39d5-656d-41d9-b145-32df01e2680c")
+		)
+		(pin "2"
+			(uuid "d7444e78-4992-49bf-9828-591906ec8e10")
+		)
+		(instances
+			(project "Main_circuit"
+				(path "/02e8e4b0-2d68-453f-9f10-22ddb8bef6dd/bd01ca86-a8a0-4a35-8219-79c93636756b"
+					(reference "D39")
 					(unit 1)
 				)
 			)
